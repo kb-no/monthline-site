@@ -18,15 +18,11 @@ privacy/index.html    プライバシーポリシー（日本語）
 support/index.html    サポート・よくある質問（日本語）
 en/...                英語版（同じ構成）
 assets/style.css      共通のスタイル（ライト・ダーク対応）
-assets/icon.svg       仮のアイコン（リリース前にアプリのアイコンに差し替え）
+assets/icon.svg       アプリのアイコン（kb-no/tsuzuki の scripts/render-icon.mjs が描くもの）
 .nojekyll             Jekyll を通さずそのまま配信
 ```
 
 静的な HTML と CSS だけで、JavaScript、アクセス解析、トラッキング、Cookie、外部フォントや CDN は使いません。ビルドは不要です。
-
-## 公開前にやること
-
-- `assets/icon.svg` をアプリのアイコンに差し替える。
 
 ## 内容を変えるとき
 
