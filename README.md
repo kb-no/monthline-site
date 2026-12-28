@@ -6,6 +6,10 @@ iOS アプリ「Monthline」の公開ページ（プライバシーポリシー�
 - プライバシーポリシー: https://kb-no.github.io/monthline-site/privacy/ （英語: `/en/privacy/`）
 - サポート・よくある質問: https://kb-no.github.io/monthline-site/support/ （英語: `/en/support/`）
 
+## 連絡先
+
+サポート用のメールアドレス（各ページに記載）: decana-infante.2h@icloud.com
+
 ## 構成
 
 ```
@@ -21,12 +25,6 @@ assets/icon.svg       仮のアイコン（リリース前にアプリのアイ�
 静的な HTML と CSS だけで、JavaScript、アクセス解析、トラッキング、Cookie、外部フォントや CDN は使いません。ビルドは不要です。
 
 ## 公開前にやること
-
-- サポート用のメールアドレスができたら、`SUPPORT_EMAIL` をすべて置き換える（`mailto:` のリンクと表示の両方）。
-
-  ```sh
-  grep -rl SUPPORT_EMAIL --include=*.html . | xargs sed -i '' 's/SUPPORT_EMAIL/support@example.com/g'
-  ```
 
 - `assets/icon.svg` をアプリのアイコンに差し替える。
 
