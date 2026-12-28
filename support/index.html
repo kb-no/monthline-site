@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>サポート・よくある質問 | Monthline</title>
+<meta name="description" content="Monthline のサポート：お問い合わせ、バグ報告、よくある質問。">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="ja" href="https://kb-no.github.io/monthline-site/support/">
+<link rel="alternate" hreflang="en" href="https://kb-no.github.io/monthline-site/en/support/">
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../assets/icon.svg" alt="">Monthline</a>
+  <nav class="lang"><a href="../en/support/" hreflang="en" lang="en">English</a></nav>
+</header>
+<main>
+  <h1>サポート・よくある質問</h1>
+
+  <h2 id="contact">お問い合わせ・バグ報告</h2>
+  <div class="contact">
+    <p>ご質問、ご要望、不具合のご報告は、メールでお送りください。<br>
+    <a href="mailto:SUPPORT_EMAIL">SUPPORT_EMAIL</a></p>
+  </div>
+  <p>不具合のご報告には、次の内容を書いていただけると調べやすくなります。</p>
+  <ul>
+    <li>何をしたときに、何が起きたか（できれば、どうなると思っていたか）</li>
+    <li>アプリのバージョン、iOS のバージョン、端末の機種</li>
+    <li>必要なら画面のスクリーンショット（予定や記録の名前など、見られたくない部分は隠してください）</li>
+  </ul>
+  <p>アプリの「設定」の「このアプリについて」から、アプリのバージョン、iOS のバージョン、端末の機種をメールに入れられます。「バージョン」をタップするとこれらがコピーされるので、メールに貼り付けてください。これらの情報は、利用者がメールを送らない限りどこにも送られません。</p>
+  <p>個人で開発しているため、お返事に時間がかかることがあります。</p>
+
+  <h2 id="faq">よくある質問</h2>
+
+  <h3 id="permissions">カレンダーやリマインダーが表示されません</h3>
+  <p>Monthline は、iOS で許可されたときだけ、端末のカレンダーとリマインダーを読み取ります。最初に表示される確認で「許可しない」を選んだ場合は、iOS の「設定」アプリで Monthline を開き、「カレンダー」（リマインダーは「リマインダー」）へのアクセスを許可してください。</p>
+  <p>リマインダーは、アプリの「設定」でリマインダーの表示をオンにすると表示されます。カレンダーやリマインダーのリストごとに、表示・非表示も選べます。カレンダーを許可しなくても、記録の機能は使えます。</p>
+
+  <h3 id="data">データはどこに保存されますか？</h3>
+  <p>すべて端末の中です。Monthline にはサーバーがなく、データが開発者に送られることはありません。</p>
+  <ul>
+    <li><strong>予定とリマインダー：</strong>iOS のカレンダー・リマインダー（iCloud、Google などのアカウント）に保存されます。Monthline はそれを読み書きするだけです。</li>
+    <li><strong>記録・カレンダーのセット・設定：</strong>端末の中の、Monthline とそのウィジェットだけが使う領域に保存されます。</li>
+  </ul>
+  <p>詳しくは<a href="../privacy/">プライバシーポリシー</a>をご覧ください。</p>
+
+  <h3 id="backup">機種変更のとき、データを移せますか？（書き出し・読み込み）</h3>
+  <p>アプリの「設定」の「バックアップ」で「データを書き出す」を選ぶと、記録（アーカイブを含むすべての日）とカレンダーのセットを1つのファイルに保存できます。「ファイル」アプリや iCloud Drive などに保存し、新しい端末の Monthline で「データを読み込む」を選んでください。</p>
+  <ul>
+    <li>予定とリマインダーはカレンダーのアカウントに残るため、ファイルには入りません。</li>
+    <li>読み込むと、いまの記録とカレンダーのセットはファイルの内容に置き換わります。置き換える前のデータは30日間残り、「読み込む前のデータに戻す」で元に戻せます。</li>
+    <li>端末全体の iCloud バックアップなどから復元した場合も、Monthline のデータが含まれることがあります（iOS の設定によります）。</li>
+  </ul>
+
+  <h3 id="widgets">ウィジェットについて</h3>
+  <p>ホーム画面に「今日の予定」「今週の予定」「今月の予定」「記録」のウィジェットを置けます。</p>
+  <p>「記録」のウィジェットでは、ホーム画面で人に見られないよう、記録の名前は初期設定で表示されません。名前を表示するには、ウィジェットを長押しして「ウィジェットを編集」を選び、「記録の名前を表示」をオンにしてください。オンにしても、ロック中など iOS が内容を伏せる場面では名前が隠されます。</p>
+  <p>ウィジェットが空のときは、一度 Monthline を開いてください。カレンダーへのアクセスが許可されていないと、予定のウィジェットには許可を求める案内が表示されます。</p>
+
+  <h3 id="delete">データを削除したい</h3>
+  <ul>
+    <li><strong>記録：</strong>記録を開き、「記録を削除」を選びます。その記録の履歴もすべて端末から削除され、元に戻せません。</li>
+    <li><strong>読み込む前のコピー：</strong>「設定」の「バックアップ」で「読み込む前のコピーを削除」を選ぶと、すぐに削除できます（期限が来ると自動でも削除されます）。</li>
+    <li><strong>すべてのデータ：</strong>Monthline を端末から削除すると、端末に保存された記録・設定などもすべて削除されます。必要なら先に書き出してください。</li>
+    <li><strong>予定とリマインダー：</strong>Monthline を削除しても、カレンダーのアカウントに残ります。Monthline で予定を削除すると、そのカレンダーを同期しているほかの端末からも削除されます。</li>
+  </ul>
+
+  <h3 id="ipad">iPad で使えますか？</h3>
+  <p>はい。iPad でも使えます。横向きや、ウインドウの大きさを変えて使うこともできます。データは端末ごとに保存されるため、iPhone と iPad の間で記録は自動では同期されません。移すときは、上の「書き出し・読み込み」をお使いください。予定とリマインダーは、iCloud などのカレンダーのアカウントを通じて各端末で表示されます。</p>
+</main>
+<footer>
+  <p><a href="../">Monthline</a> · <a href="../privacy/">プライバシーポリシー</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Monthline">
+  <!-- Placeholder icon. Replace with the app icon before release. -->
+  <rect width="128" height="128" rx="28" fill="#2f7e50"/>
+  <g fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round">
+    <line x1="30" y1="44" x2="98" y2="44"/>
+    <line x1="30" y1="64" x2="98" y2="64"/>
+    <line x1="30" y1="84" x2="74" y2="84"/>
+  </g>
+</svg>

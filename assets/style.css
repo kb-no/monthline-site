@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #1c1c1e;
+  --muted: #6b6b70;
+  --line: #e3e3e6;
+  --accent: #2f7e50;
+  --card: #f5f5f7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121212;
+    --text: #f2f2f4;
+    --muted: #a0a0a6;
+    --line: #2e2e32;
+    --accent: #6cc68f;
+    --card: #1c1c1f;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Segoe UI", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  line-height: 1.75;
+}
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  padding-top: 1.25rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line);
+}
+.brand { display: flex; align-items: center; gap: .6rem; color: inherit; text-decoration: none; font-weight: 600; }
+.brand img { width: 32px; height: 32px; }
+nav.lang a { color: var(--muted); font-size: .9rem; }
+main { padding-top: 1.5rem; padding-bottom: 2.5rem; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: .5rem 0 1rem; }
+h2 { font-size: 1.2rem; margin: 2.2rem 0 .6rem; padding-top: .4rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.02rem; margin: 1.6rem 0 .3rem; }
+a { color: var(--accent); }
+ul, ol { padding-left: 1.4rem; }
+li { margin: .25rem 0; }
+.meta { color: var(--muted); font-size: .9rem; }
+.hero { text-align: center; padding: 2rem 0 1rem; }
+.hero img { width: 112px; height: 112px; }
+.hero h1 { font-size: 2rem; margin: .8rem 0 .2rem; }
+.hero p { color: var(--muted); margin: 0; }
+.cards { list-style: none; padding: 0; display: grid; gap: .8rem; margin-top: 2rem; }
+.cards a {
+  display: block; padding: 1rem 1.2rem; border-radius: 14px; background: var(--card);
+  color: inherit; text-decoration: none;
+}
+.cards a strong { display: block; color: var(--accent); }
+.cards a span { color: var(--muted); font-size: .92rem; }
+.contact { background: var(--card); border-radius: 14px; padding: 1rem 1.2rem; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .92em; }
+footer { padding-top: 1rem; padding-bottom: 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+footer a { color: var(--muted); }
